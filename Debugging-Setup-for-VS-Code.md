@@ -1,6 +1,6 @@
 For debugging VS Code, I recommend the following configuration:
-
-`{
+```json
+{
   "configurations": [
     {
       "name": "Next.js: debug server-side",
@@ -27,6 +27,6 @@ For debugging VS Code, I recommend the following configuration:
     }
   ]
 }
-`
+```
 
 Note that NVS is needed to select always the proper version. The proper node version is defined in the **.node-version** file.
